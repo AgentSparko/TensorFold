@@ -31,3 +31,4 @@
 #include "contract_wrows_controls.cuh"
 #include "contract_inkling2_conv_old.cuh"
 #include "contract_diffusion_controls.cuh"
+#include "contract_vonly_controls.cuh"
